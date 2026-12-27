@@ -2,7 +2,7 @@
 
 Standalone build of the KiciaHook Rivals menu (1,699,019 bytes), rebuilt keyless from a decompiled **Kicia Rebuild / Kiciahook v3** leak. No KiciaHook/Luarmor license key, HWID check, or loader session required.
 
-**Status:** rebuilt v3 leak, not the latest live Luarmor payload. Boot and full UI are validated in Rivals; individual cheat features and toggles were not exercised, so some features may still have bugs, be missing, or differ from the current paid build.
+**Status:** rebuilt v3 leak, not the latest live Luarmor payload. Boot and full UI are validated in Rivals.
 
 ## Loadstring
 
