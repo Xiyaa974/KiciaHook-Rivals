@@ -18,7 +18,6 @@ Run inside Rivals in your executor.
 - Read loader. See Luarmor v4 key check, stage2/stage3 VM, `x.luarmor` warm chain, and `/init` auth.
 - Get readable hub. Decompiled leak `yamalskibs_kiciahookdeobf.txt` — **Kicia Rebuild / Kiciahook v3**, not the latest live Luarmor payload.
 - Leak is already keyless. No `script_key` check, no HWID auth, no Luarmor endpoints. Only asset GETs (`kiciahook-org/v3-assets`) and Roblox group-role GETs.
-- Package. Embed the readable hub in a self-contained loader. Runtime boots the embedded hub via `loadstring`; no auth fetch, no key, no session.
 
 ## Details
 
